@@ -93,6 +93,6 @@ stages:
                   inputs:
                     azureSubscription: "Pay-As-You-Go - SSI (ee9f0e11-43bd-4668-8728-b0ce2d0bee8a)"
                     appType: "webAppLinux"
-                    appName: "LearnToPlay"
+                    appName: "ssi-learntoplay-prod-web"
                     package: "$(Pipeline.Workspace)/standalone-app.zip"
                     startUpCommand: "node server.js"
